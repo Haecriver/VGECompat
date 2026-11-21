@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>VGE Compat</name>
+	<author>Haecriver</author>
+	<url>https://github.com/CombatExtended-Continued/CombatExtended</url>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<packageId>Haecriver.VGECompat</packageId>
+	<description>Patch VGE1 and VGE2 for Combat Extended</description>
+	<modIconPath IgnoreIfNoMatchingField="True">UI/Icons/CE_ModIcon_JustHat</modIconPath>
+	<modDependencies>
+		<li>
+			<packageId>CETeam.CombatExtended</packageId>
+			<displayName>Combat Extended</displayName>
+		</li>
+		<li>
+			<packageId>vanillaexpanded.gravship</packageId>
+			<displayName>Vanilla Gravship Expended - Chapter 1</displayName>
+		</li>
+		<li>
+			<packageId>vanillaexpanded.gravship2</packageId>
+			<displayName>Vanilla Gravship Expended - Chapter 2</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+
+	</loadAfter>
+</ModMetaData>
