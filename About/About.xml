@@ -25,8 +25,8 @@
 		</li>
 	</modDependencies>
 	<loadAfter>
-		<li>CETeam.CombatExtended</li>
 		<li>vanillaexpanded.gravship</li>
 		<li>vanillaexpanded.gravship2</li>
+		<li>CETeam.CombatExtended</li>
 	</loadAfter>
 </ModMetaData>
